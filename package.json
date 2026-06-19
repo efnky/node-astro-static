@@ -1,0 +1,14 @@
+{
+  "name": "node-astro-static",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build",
+    "start": "serve dist -l ${PORT:-8080}"
+  },
+  "dependencies": {
+    "astro": "4.14.2",
+    "serve": "14.2.3"
+  }
+}
